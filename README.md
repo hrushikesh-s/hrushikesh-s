@@ -6,6 +6,8 @@ I am a PhD candidate in Materials Science and Engineering at UC Berkeley and Law
 I build high-throughput lattice-dynamics workflows, open phonon datasets, and fine-tuned machine-learned interatomic potentials.
 Most of my code goes into [atomate2](https://github.com/materialsproject/atomate2), [Pheasy](https://gitlab.com/cplin/pheasy), and the [Materials Project](https://next-gen.materialsproject.org).
 
+Awards: [MRS Silver Graduate Student Award](https://www.mrs.org/advancing-careers/award-central/fall-awards/graduate-student-awards) (Fall 2026) · [Best Poster Award](https://x.com/Materials_MRS/status/2049898515892179059) (MRS Spring 2026) · Psi-k CECI Award finalist (2026)
+
 ![Open-source contributions](stats.svg)
 
 ![Software ecosystem and live contributions](ecosystem.svg)
