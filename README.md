@@ -8,8 +8,6 @@ Most of my code goes into [atomate2](https://github.com/materialsproject/atomate
 
 Awards: [MRS Silver Graduate Student Award](https://www.mrs.org/advancing-careers/award-central/spring-awards/graduate-student-awards/past-recipients) (Fall 2026) · [Best Poster Award](https://x.com/Materials_MRS/status/2049898515892179059) (MRS Spring 2026) · Psi-k CECI Award finalist (2026)
 
-Awards: [MRS Silver Graduate Student Award](https://www.mrs.org/advancing-careers/award-central/fall-awards/graduate-student-awards) (Fall 2026) · [Best Poster Award](https://x.com/Materials_MRS/status/2049898515892179059) (MRS Spring 2026) · Psi-k CECI Award finalist (2026)
-
 ![Open-source contributions](stats.svg)
 
 ![Software ecosystem and live contributions](ecosystem.svg)
