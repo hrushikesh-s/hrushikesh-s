@@ -60,6 +60,7 @@ The open and planned atomate2 PRs of our group are listed in [this tracking issu
 <!-- GITLAB-MRS:START -->
 | Merge request | Status |
 |---|---|
+| [Fix three failing tests on develop (`!15`)](https://gitlab.com/cplin/pheasy/-/merge_requests/15) | merged Dec 2026 |
 | [Stop rref_sparse from taking pivots from noise rows (`!11`)](https://gitlab.com/cplin/pheasy/-/merge_requests/11) | merged Dec 2026 |
 | [Use the dense RREF for the Born-Huang and Huang null-space step (`!10`)](https://gitlab.com/cplin/pheasy/-/merge_requests/10) | merged Dec 2026 |
 | [Support ASE >= 3.22.1 with Quantum ESPRESSO ibrav != 0 (`!8`)](https://gitlab.com/cplin/pheasy/-/merge_requests/8) | merged Dec 2026 |
