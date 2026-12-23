@@ -60,6 +60,7 @@ The open and planned atomate2 PRs of our group are listed in [this tracking issu
 <!-- GITLAB-MRS:START -->
 | Merge request | Status |
 |---|---|
+| [Support Python 3.10 to 3.14 (`!16`)](https://gitlab.com/cplin/pheasy/-/merge_requests/16) | merged Dec 2026 |
 | [Fix three failing tests on develop (`!15`)](https://gitlab.com/cplin/pheasy/-/merge_requests/15) | merged Dec 2026 |
 | [Stop rref_sparse from taking pivots from noise rows (`!11`)](https://gitlab.com/cplin/pheasy/-/merge_requests/11) | merged Dec 2026 |
 | [Use the dense RREF for the Born-Huang and Huang null-space step (`!10`)](https://gitlab.com/cplin/pheasy/-/merge_requests/10) | merged Dec 2026 |
@@ -68,7 +69,6 @@ The open and planned atomate2 PRs of our group are listed in [this tracking issu
 | [Speed up sensing matrix construction and fix batched accumulation (`!6`)](https://gitlab.com/cplin/pheasy/-/merge_requests/6) | merged Nov 2026 |
 | [Validate --dim/--magmom with --scell, accept list MAGMOM, and add tests (`!5`)](https://gitlab.com/cplin/pheasy/-/merge_requests/5) | merged Nov 2026 |
 | [Add support for reading displacement and force matrices from .npy files (`!1`)](https://gitlab.com/cplin/pheasy/-/merge_requests/1) | merged Nov 2026 |
-| [Support Python 3.10 to 3.14 (`!16`)](https://gitlab.com/cplin/pheasy/-/merge_requests/16) | in review |
 | [Add 2D polar dipole-dipole Born-Huang and Huang rotational invariance (`!12`)](https://gitlab.com/cplin/pheasy/-/merge_requests/12) | in review |
 <!-- GITLAB-MRS:END -->
 
