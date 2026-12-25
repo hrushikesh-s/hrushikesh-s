@@ -70,6 +70,7 @@ The open and planned atomate2 PRs of our group are listed in [this tracking issu
 | [Speed up sensing matrix construction and fix batched accumulation (`!6`)](https://gitlab.com/cplin/pheasy/-/merge_requests/6) | merged Nov 2026 |
 | [Validate --dim/--magmom with --scell, accept list MAGMOM, and add tests (`!5`)](https://gitlab.com/cplin/pheasy/-/merge_requests/5) | merged Nov 2026 |
 | [Add support for reading displacement and force matrices from .npy files (`!1`)](https://gitlab.com/cplin/pheasy/-/merge_requests/1) | merged Nov 2026 |
+| [Fix the magnetic symmetry options --is_magnetic and --magmom (`!19`)](https://gitlab.com/cplin/pheasy/-/merge_requests/19) | in review |
 | [Always recompute the long-range force constants of a fit (`!18`)](https://gitlab.com/cplin/pheasy/-/merge_requests/18) | in review |
 | [Add 2D polar Born-Huang and Huang rotational invariance up to quadrupoles (`!12`)](https://gitlab.com/cplin/pheasy/-/merge_requests/12) | in review |
 <!-- GITLAB-MRS:END -->
