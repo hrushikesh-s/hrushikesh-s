@@ -35,26 +35,31 @@
 <rect x="572" y="185" width="27.8" height="9" rx="4.5" fill="var(--bar)"/>
 <text class="num" x="806" y="195">4</text>
 <line x1="28" y1="224" x2="832" y2="224" stroke="var(--line)"/>
-<text class="head" x="28" y="246">MERGED PR/MR CADENCE BY QUARTER (2023 to 2026)</text>
-<rect x="28.0" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2023 Q1: 1 merged</title></rect>
+<text class="head" x="28" y="246">MERGED PR/MR CADENCE BY QUARTER (2023 to 2027)</text>
+<rect x="28.0" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2023 Q1: 1 merged</title></rect>
 <text x="28.0" y="309" fill="var(--muted)" font-size="10.5">2023</text>
-<rect x="78.8" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2023 Q2: 2 merged</title></rect>
-<rect x="129.5" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2023 Q3: 2 merged</title></rect>
-<rect x="180.2" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.50"><title>2023 Q4: 7 merged</title></rect>
-<rect x="231.0" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2024 Q1: 1 merged</title></rect>
-<text x="231.0" y="309" fill="var(--muted)" font-size="10.5">2024</text>
-<rect x="281.8" y="291.0" width="42.8" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2024 Q2: 0 merged</title></rect>
-<rect x="332.5" y="291.0" width="42.8" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2024 Q3: 0 merged</title></rect>
-<rect x="383.2" y="291.0" width="42.8" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2024 Q4: 0 merged</title></rect>
-<rect x="434.0" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2025 Q1: 1 merged</title></rect>
-<text x="434.0" y="309" fill="var(--muted)" font-size="10.5">2025</text>
-<rect x="484.8" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2025 Q2: 1 merged</title></rect>
-<rect x="535.5" y="291.0" width="42.8" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2025 Q3: 0 merged</title></rect>
-<rect x="586.2" y="291.0" width="42.8" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2025 Q4: 0 merged</title></rect>
-<rect x="637.0" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.47"><title>2026 Q1: 3 merged</title></rect>
-<text x="637.0" y="309" fill="var(--muted)" font-size="10.5">2026</text>
-<rect x="687.8" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2026 Q2: 1 merged</title></rect>
-<rect x="738.5" y="289.0" width="42.8" height="5.0" rx="2" fill="var(--bar)" opacity="0.47"><title>2026 Q3: 3 merged</title></rect>
-<rect x="789.2" y="256.0" width="42.8" height="38.0" rx="2" fill="var(--bar)" opacity="1.00"><title>2026 Q4: 80 merged</title></rect>
-<text x="832" y="309" fill="var(--muted)" font-size="10.5" text-anchor="end">updated 2026-12-31</text>
+<rect x="68.6" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2023 Q2: 2 merged</title></rect>
+<rect x="109.2" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2023 Q3: 2 merged</title></rect>
+<rect x="149.8" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.50"><title>2023 Q4: 7 merged</title></rect>
+<rect x="190.4" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2024 Q1: 1 merged</title></rect>
+<text x="190.4" y="309" fill="var(--muted)" font-size="10.5">2024</text>
+<rect x="231.0" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2024 Q2: 0 merged</title></rect>
+<rect x="271.6" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2024 Q3: 0 merged</title></rect>
+<rect x="312.2" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2024 Q4: 0 merged</title></rect>
+<rect x="352.8" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2025 Q1: 1 merged</title></rect>
+<text x="352.8" y="309" fill="var(--muted)" font-size="10.5">2025</text>
+<rect x="393.4" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2025 Q2: 1 merged</title></rect>
+<rect x="434.0" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2025 Q3: 0 merged</title></rect>
+<rect x="474.6" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2025 Q4: 0 merged</title></rect>
+<rect x="515.2" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.47"><title>2026 Q1: 3 merged</title></rect>
+<text x="515.2" y="309" fill="var(--muted)" font-size="10.5">2026</text>
+<rect x="555.8" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.46"><title>2026 Q2: 1 merged</title></rect>
+<rect x="596.4" y="289.0" width="32.6" height="5.0" rx="2" fill="var(--bar)" opacity="0.47"><title>2026 Q3: 3 merged</title></rect>
+<rect x="637.0" y="256.0" width="32.6" height="38.0" rx="2" fill="var(--bar)" opacity="1.00"><title>2026 Q4: 80 merged</title></rect>
+<rect x="677.6" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2027 Q1: 0 merged</title></rect>
+<text x="677.6" y="309" fill="var(--muted)" font-size="10.5">2027</text>
+<rect x="718.2" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2027 Q2: 0 merged</title></rect>
+<rect x="758.8" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2027 Q3: 0 merged</title></rect>
+<rect x="799.4" y="291.0" width="32.6" height="3.0" rx="2" fill="var(--track)" opacity="1"><title>2027 Q4: 0 merged</title></rect>
+<text x="832" y="309" fill="var(--muted)" font-size="10.5" text-anchor="end">updated 2027-01-01</text>
 </svg>
